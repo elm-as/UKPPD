@@ -1,0 +1,8 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: price_paid
+        description: "Yearly Price Paid files appended as-is, with source_file."
+      - name: load_manifest

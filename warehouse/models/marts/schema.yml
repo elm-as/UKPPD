@@ -1,0 +1,17 @@
+version: 2
+models:
+  - name: fct_sales
+    description: "Grain: one current Price Paid transaction."
+    columns:
+      - name: transaction_id
+        data_tests: [unique, not_null]
+  - name: mart_category_effect
+  - name: mart_monthly_market
+    columns:
+      - name: transfer_month
+        data_tests: [unique, not_null]
+  - name: mart_mix_adjusted_change
+  - name: mart_county_change
+    columns:
+      - name: county
+        data_tests: [unique]

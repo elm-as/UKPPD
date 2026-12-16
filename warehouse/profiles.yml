@@ -1,0 +1,7 @@
+ukppd:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('UKPPD_DUCKDB_PATH', '../data/ukppd.duckdb') }}"
+      threads: 4

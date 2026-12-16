@@ -1,0 +1,19 @@
+version: 2
+models:
+  - name: stg_price_paid
+    columns:
+      - name: transaction_id
+        data_tests: [unique, not_null]
+      - name: price
+        data_tests: [not_null]
+      - name: ppd_category
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['A', 'B']
+      - name: property_type
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('property_types')
+                field: property_type
